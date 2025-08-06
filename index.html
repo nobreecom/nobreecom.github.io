@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nobre Comércio Digital</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #000;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+    }
+    .cover-container {
+      width: 100%;
+      overflow: hidden;
+    }
+    .cover {
+      width: 100%;
+      max-height: 250px;
+      object-fit: cover;
+    }
+    .profile-name {
+      font-size: 2.2em;
+      font-weight: bold;
+      margin: 20px 0;
+    }
+    .links {
+      margin: 20px 0;
+    }
+    .links a {
+      margin: 0 10px;
+      display: inline-block;
+    }
+    .links img {
+      width: 50px;
+      height: 50px;
+      filter: brightness(0) invert(1); /* deixa o ícone branco */
+      transition: transform 0.2s;
+    }
+    .links img:hover {
+      transform: scale(1.1);
+    }
+    .gallery {
+      margin-top: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .gallery img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Imagem de capa -->
+  <div class="cover-container">
+    <img src="NOBRE.jpeg" alt="Logomarca" class="cover" />
+  </div>
+
+  <!-- Nome como 'foto de perfil' -->
+  <div class="profile-name">Nobre Comércio Digital</div>
+
+  <!-- Ícones de contato -->
+  <div class="links">
+    <a href="https://wa.me/5519998093869" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" />
+    </a>
+  </div>
+
+  <!-- Galeria de produtos (inicialmente vazia) -->
+  <div class="gallery">
+    <!-- Exemplo para adicionar depois:
+    <a href="https://link-do-produto.com" target="_blank">
+      <img src="produto1.jpg" alt="Produto 1">
+    </a>
+    -->
+  </div>
+
+</body>
+</html>
